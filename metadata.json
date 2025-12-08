@@ -1,0 +1,5 @@
+{
+  "name": "Christmas Card Creator",
+  "description": "A festive AI-powered web application to create and customize Christmas cards using Google Gemini.",
+  "requestFramePermissions": []
+}
